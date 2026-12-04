@@ -1,0 +1,4457 @@
+{
+ "version": 1,
+ "rooms": [
+  {
+   "id": "apothecary",
+   "name": "Apothecary's shop",
+   "kind": "shop",
+   "tags": [
+    "trade:apothecary",
+    "trade:chemist",
+    "trade:druggist",
+    "size:small",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    4.8,
+    5.6,
+    3
+   ],
+   "spawn": {
+    "pos": [
+     1.3,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.3,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.2,
+      0,
+      -1.82
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 46700,
+   "bytes": 1658384,
+   "baked": true,
+   "file": "apothecary.glb",
+   "sources": null
+  },
+  {
+   "id": "attic_room",
+   "name": "Attic room",
+   "kind": "lodging",
+   "tags": [
+    "home",
+    "class:poor",
+    "size:small",
+    "serves:lodging",
+    "serves:home",
+    "serves:attic"
+   ],
+   "story": null,
+   "size": [
+    4.2,
+    4.6,
+    2.7
+   ],
+   "spawn": {
+    "pos": [
+     1,
+     0,
+     -3.8
+    ],
+    "yaw": -3.142
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Down the stairs",
+     "wall": "back",
+     "pos": [
+      1,
+      0,
+      -3.9
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bed",
+     "label": "Bed",
+     "pos": [
+      -1.2,
+      0,
+      -2.3
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 4334,
+   "bytes": 314200,
+   "baked": true,
+   "file": "attic_room.glb",
+   "sources": "attic room under the roof (chambre de bonne, mansarde): sloping ceilings with exposed rafters, a low window in the gable, bed, trunk, chair, washbasin. The poorest lodgings and servants lived up here."
+  },
+  {
+   "id": "bakery",
+   "name": "Baker's shop",
+   "kind": "shop",
+   "tags": [
+    "trade:baker",
+    "trade:boulanger",
+    "size:small",
+    "serves:bakery",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    4.8,
+    5.8,
+    3
+   ],
+   "spawn": {
+    "pos": [
+     1.4,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.4,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.1,
+      0,
+      -1.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 13520,
+   "bytes": 866940,
+   "baked": true,
+   "file": "bakery.glb",
+   "sources": "baker's shop (boulangerie): bread on slatted racks, a counter with scales (bread sold by weight under the Maximum, Sept 1793), the oven mouth at the back, flour sacks, a kneading trough (petrin)."
+  },
+  {
+   "id": "barriere_customs",
+   "name": "The Barriere office (toll house)",
+   "kind": "office",
+   "tags": [
+    "story",
+    "public",
+    "military",
+    "size:medium",
+    "serves:toll_office"
+   ],
+   "story": "departure_barrier",
+   "size": [
+    5.6,
+    6.2,
+    3.6
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the barrier and the road",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Papers at the counter",
+     "pos": [
+      0.2,
+      0,
+      -2.9
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 9698,
+   "bytes": 428096,
+   "baked": true,
+   "file": "barriere_customs.glb",
+   "sources": "the office of a Barriere in Ledoux's tax wall (Barriere de la Chapelle for the road north; ATOTC 3.13 the coach is stopped and the papers read): a stone room with the clerks' counter, the register of passes, scales and seized goods, the guard's muskets, a stove, benches for travellers."
+  },
+  {
+   "id": "bookseller_printer",
+   "name": "Printer and bookseller",
+   "kind": "shop",
+   "tags": [
+    "trade:printer",
+    "trade:bookseller",
+    "trade:libraire",
+    "trade:newspaper",
+    "size:medium",
+    "serves:shop",
+    "serves:workshop"
+   ],
+   "story": null,
+   "size": [
+    6.4,
+    8.4,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     2,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.4,
+      0,
+      -1.8
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_press",
+     "label": "The press",
+     "pos": [
+      -1.2,
+      0,
+      -5.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 29322,
+   "bytes": 1507516,
+   "baked": true,
+   "file": "bookseller_printer.glb",
+   "sources": null
+  },
+  {
+   "id": "bourgeois_salon",
+   "name": "Bourgeois salon",
+   "kind": "salon",
+   "tags": [
+    "home",
+    "class:rich",
+    "size:medium",
+    "serves:home",
+    "serves:salon",
+    "serves:apartment"
+   ],
+   "story": null,
+   "size": [
+    6.6,
+    7.4,
+    3.6
+   ],
+   "spawn": {
+    "pos": [
+     2.2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:stairwell_landing",
+     "label": "Out to the stairs",
+     "wall": "front",
+     "pos": [
+      2.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_sofa",
+     "label": "The canape",
+     "pos": [
+      0.4,
+      0,
+      -5.2
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_fire",
+     "label": "By the fire",
+     "pos": [
+      -2.3,
+      0,
+      -3.7
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 20548,
+   "bytes": 952060,
+   "baked": true,
+   "file": "bourgeois_salon.glb",
+   "sources": "bourgeois apartment salon (Louis XVI): pale painted boiseries, herringbone parquet, marble chimneypiece with a mirror (trumeau) and a clock, canape and bergeres, a square pianoforte, a card table, chandelier, silk curtains. The comfortable apartments of the Marais or the Chaussee-d'Antin; serves notaries', deputies' and rentiers' homes."
+  },
+  {
+   "id": "butcher",
+   "name": "Butcher's shop",
+   "kind": "shop",
+   "tags": [
+    "trade:butcher",
+    "trade:boucher",
+    "trade:charcutier",
+    "size:small",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    5,
+    6,
+    3.2
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.2,
+      0,
+      -1.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 6882,
+   "bytes": 403704,
+   "baked": true,
+   "file": "butcher.glb",
+   "sources": "butcher's shop (boucherie, etal): an open front with an iron grille, meat hung on hooks from rails, chopping blocks, a counter, sawdust on the floor. Meat was rationed by card in Paris from spring 1794."
+  },
+  {
+   "id": "cafe",
+   "name": "Cafe",
+   "kind": "cafe",
+   "tags": [
+    "trade:cafe",
+    "trade:limonadier",
+    "size:medium",
+    "serves:cafe"
+   ],
+   "story": null,
+   "size": [
+    6.6,
+    9,
+    3.6
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter (dame de comptoir)",
+     "pos": [
+      -1.6,
+      0,
+      -7.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      1.2,
+      0,
+      -2.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 27262,
+   "bytes": 1113588,
+   "baked": true,
+   "file": "cafe.glb",
+   "sources": null
+  },
+  {
+   "id": "carter_office",
+   "name": "A carter's office",
+   "kind": "shop",
+   "tags": [
+    "shop",
+    "size:small",
+    "serves:carter"
+   ],
+   "story": null,
+   "size": [
+    5,
+    6,
+    3.2
+   ],
+   "spawn": {
+    "pos": [
+     1.4,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.4,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "locked",
+     "label": "The yard",
+     "wall": "back",
+     "pos": [
+      -1.1,
+      0,
+      -5.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_desk",
+     "label": "Before the carter's desk",
+     "pos": [
+      1.2,
+      0,
+      -2.6
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_master",
+     "label": "The carter's desk",
+     "pos": [
+      1.2,
+      0,
+      -4
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_bench",
+     "label": "The carters' bench",
+     "pos": [
+      -1.8,
+      0,
+      -4.6
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "tris": 8484,
+   "bytes": 462212,
+   "baked": true,
+   "file": "carter_office.glb",
+   "sources": null
+  },
+  {
+   "id": "cellar",
+   "name": "Cellar",
+   "kind": "cellar",
+   "tags": [
+    "underground",
+    "size:medium",
+    "serves:cellar",
+    "serves:store"
+   ],
+   "story": null,
+   "size": [
+    5,
+    9,
+    2.7
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -1.3
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Up the steps to the street",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_casks",
+     "label": "Among the casks",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "tris": 18180,
+   "bytes": 555364,
+   "baked": true,
+   "file": "cellar.glb",
+   "sources": "vaulted cellar (cave) under a Paris house: rubble barrel vault, casks on cradles, bottle bins, the stone stair down from the street door, a small air vent (soupirail). Serves wine merchants, taverns and houses."
+  },
+  {
+   "id": "chemist_shop",
+   "name": "The chemist's shop (Carton)",
+   "kind": "shop",
+   "tags": [
+    "story",
+    "trade:apothecary",
+    "size:small"
+   ],
+   "story": "chemist_shop",
+   "size": [
+    3.8,
+    4.6,
+    2.6
+   ],
+   "spawn": {
+    "pos": [
+     1,
+     0,
+     -0.75
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.2,
+      0,
+      -1.37
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 38000,
+   "bytes": 1203248,
+   "baked": true,
+   "file": "chemist_shop.glb",
+   "sources": null
+  },
+  {
+   "id": "church_nave",
+   "name": "Church nave",
+   "kind": "church",
+   "tags": [
+    "worship",
+    "public",
+    "size:huge",
+    "serves:church",
+    "serves:temple"
+   ],
+   "story": null,
+   "size": [
+    12,
+    26,
+    15
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1.6
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_altar",
+     "label": "Before the altar",
+     "pos": [
+      0,
+      0,
+      -21
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_pulpit",
+     "label": "Under the pulpit",
+     "pos": [
+      -3.6,
+      0,
+      -14
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 115254,
+   "bytes": 3887696,
+   "baked": true,
+   "file": "church_nave.glb",
+   "sources": "parish church nave (classical, like Saint-Roch or Saint-Sulpice): pilasters, a barrel vault with transverse arches, tall round-headed windows, rows of rush chairs (French churches used chairs), pulpit, altar on steps. 1793-94: most were closed, made Temples of Reason (Nov 1793) or used as section halls and stores."
+  },
+  {
+   "id": "coach_house",
+   "name": "The coach house (a coach stand)",
+   "kind": "stable",
+   "tags": [
+    "trade:coach_hire",
+    "trade:loueur",
+    "trade:fiacre",
+    "size:large",
+    "serves:stable",
+    "serves:coach_stand"
+   ],
+   "story": null,
+   "size": [
+    7,
+    9,
+    4.2
+   ],
+   "spawn": {
+    "pos": [
+     1.2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_coach",
+     "label": "By the coach",
+     "pos": [
+      -0.4,
+      0,
+      -2.6
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_bench",
+     "label": "The coachmen's bench",
+     "pos": [
+      -2.9,
+      0,
+      -1.8
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_stall",
+     "label": "Stalls",
+     "pos": [
+      -2.5,
+      0,
+      -6.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 8592,
+   "bytes": 661864,
+   "baked": true,
+   "file": "coach_house.glb",
+   "sources": null
+  },
+  {
+   "id": "cobbler",
+   "name": "Cobbler's shop",
+   "kind": "shop",
+   "tags": [
+    "trade:shoemaker",
+    "trade:cobbler",
+    "trade:cordonnier",
+    "trade:leather",
+    "size:small",
+    "serves:shop",
+    "serves:workshop"
+   ],
+   "story": null,
+   "size": [
+    3.8,
+    4.8,
+    2.8
+   ],
+   "spawn": {
+    "pos": [
+     1.2,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bench",
+     "label": "Cobbler's bench",
+     "pos": [
+      -0.7,
+      0,
+      -1.55
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "tris": 6820,
+   "bytes": 399028,
+   "baked": true,
+   "file": "cobbler.glb",
+   "sources": null
+  },
+  {
+   "id": "commune_hall",
+   "name": "The Commune (Hotel de Ville council hall)",
+   "kind": "assembly",
+   "tags": [
+    "landmark",
+    "public",
+    "size:huge",
+    "serves:assembly_hall"
+   ],
+   "story": "commune",
+   "size": [
+    14,
+    20,
+    8
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1.2
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the Place de Greve",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "The council table",
+     "pos": [
+      0,
+      0,
+      -14.6
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_public",
+     "label": "Behind the rail",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 40228,
+   "bytes": 2202540,
+   "baked": true,
+   "file": "commune_hall.glb",
+   "sources": "the council hall of the Commune at the Hotel de Ville: Renaissance proportions, tall windows on the Place de Greve side, a carved chimneypiece, coffered ceiling; the council at a horseshoe of tables with green cloth, the mayor's desk raised at the end, a rail for the public and petitioners (9 Thermidor was played out here)."
+  },
+  {
+   "id": "conciergerie_cell",
+   "name": "Conciergerie: the condemned cell",
+   "kind": "prison_cell",
+   "tags": [
+    "story",
+    "prison",
+    "size:small"
+   ],
+   "story": "conciergerie_cell",
+   "size": [
+    3.2,
+    4,
+    3
+   ],
+   "spawn": {
+    "pos": [
+     0.5,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:conciergerie_corridor",
+     "label": "The corridor",
+     "wall": "front",
+     "pos": [
+      0.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "The table (the letter)",
+     "pos": [
+      0.7,
+      0,
+      -2.05
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_pallet",
+     "label": "The straw pallet",
+     "pos": [
+      -1.1,
+      0,
+      -2.2
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 6332,
+   "bytes": 301792,
+   "baked": true,
+   "file": "conciergerie_cell.glb",
+   "sources": "ATOTC 3.13: the condemned cell in the Conciergerie where Carton dictates the letter and changes places with Darnay: a stone vault, a high grating, a table with pen, ink and paper, a chair, a pallet of straw."
+  },
+  {
+   "id": "conciergerie_corridor",
+   "name": "Conciergerie: the prisoners' corridor",
+   "kind": "prison",
+   "tags": [
+    "story",
+    "prison",
+    "size:long"
+   ],
+   "story": "conciergerie",
+   "size": [
+    3.2,
+    16,
+    4.6
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out (the guarded gate)",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:conciergerie_cell",
+     "label": "The condemned cell",
+     "wall": "back",
+     "pos": [
+      0,
+      0,
+      -15.3
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "exit_2",
+     "target": "locked",
+     "label": "A cell",
+     "wall": "left",
+     "pos": [
+      -0.9,
+      0,
+      -3
+     ],
+     "yaw": -4.712
+    },
+    {
+     "name": "exit_3",
+     "target": "locked",
+     "label": "A cell",
+     "wall": "left",
+     "pos": [
+      -0.9,
+      0,
+      -7
+     ],
+     "yaw": -4.712
+    },
+    {
+     "name": "exit_4",
+     "target": "locked",
+     "label": "A cell",
+     "wall": "left",
+     "pos": [
+      -0.9,
+      0,
+      -11
+     ],
+     "yaw": -4.712
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "Turnkeys' table",
+     "pos": [
+      0.7,
+      0,
+      -1
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 23122,
+   "bytes": 925164,
+   "baked": true,
+   "file": "conciergerie_corridor.glb",
+   "sources": "the Conciergerie: the prisoners' corridor ('rue de Paris') of the medieval palace, 'short and dark' (ATOTC 3.6) with Gothic ribbed vaults, iron-studded cell doors, grilles, the turnkeys' table and lanterns."
+  },
+  {
+   "id": "conciergerie_greffe",
+   "name": "The Conciergerie: the greffe",
+   "kind": "prison",
+   "tags": [
+    "prison",
+    "size:medium",
+    "serves:greffe"
+   ],
+   "story": null,
+   "size": [
+    6.4,
+    7.6,
+    3.8
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the Cour du Mai",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:conciergerie_corridor",
+     "label": "Through the wicket to the prisoners' corridor",
+     "wall": "back",
+     "pos": [
+      -1.7,
+      0,
+      -6.9
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_rail",
+     "label": "Before the greffier's rail",
+     "pos": [
+      1.5,
+      0,
+      -4.1
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_greffier",
+     "label": "The greffier's desk",
+     "pos": [
+      1.6,
+      0,
+      -6.3
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_bench",
+     "label": "The bench of those who wait",
+     "pos": [
+      -2.6,
+      0,
+      -2.6
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_wicket",
+     "label": "The turnkey at the wicket",
+     "pos": [
+      -1,
+      0,
+      -6.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_stool",
+     "label": "The stool where the condemned are made ready",
+     "pos": [
+      -1.6,
+      0,
+      -4.4
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "tris": 12226,
+   "bytes": 696872,
+   "baked": true,
+   "file": "conciergerie_greffe.glb",
+   "sources": null
+  },
+  {
+   "id": "convent_parlour",
+   "name": "Convent parlour",
+   "kind": "parlour",
+   "tags": [
+    "worship",
+    "institution",
+    "size:medium",
+    "serves:convent",
+    "serves:college_hall"
+   ],
+   "story": null,
+   "size": [
+    6,
+    7,
+    3.6
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_grille",
+     "label": "At the grille",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 7724,
+   "bytes": 623180,
+   "baked": true,
+   "file": "convent_parlour.glb",
+   "sources": "convent parlour (parloir): a room split by a wooden grille where visitors spoke to the nuns; benches, a crucifix (often taken down after 1792), plain whitewash. Convents were dissolved in 1792 and many became prisons, barracks or section offices; the room serves any plain institutional visiting room."
+  },
+  {
+   "id": "convention_hall",
+   "name": "The National Convention (Salle des Machines)",
+   "kind": "assembly",
+   "tags": [
+    "landmark",
+    "public",
+    "size:huge",
+    "serves:assembly_hall"
+   ],
+   "story": "convention",
+   "size": [
+    18,
+    30,
+    12
+   ],
+   "spawn": {
+    "pos": [
+     -5,
+     0,
+     -1.5
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the Tuileries",
+     "wall": "front",
+     "pos": [
+      -5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:public_safety",
+     "label": "To the Committee of Public Safety",
+     "wall": "right",
+     "pos": [
+      8.3,
+      0,
+      -25
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_tribune",
+     "label": "The tribune",
+     "pos": [
+      4.6,
+      0,
+      -15
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_mountain",
+     "label": "On the Mountain",
+     "pos": [
+      -7,
+      3.6,
+      -15
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "tris": 28848,
+   "bytes": 1521048,
+   "baked": true,
+   "file": "convention_hall.glb",
+   "sources": "the National Convention in the Salle des Machines of the Tuileries (from 10 May 1793, Gisors' fitting-out): deputies on rising benches facing the President's raised bureau and the speakers' tribune, the Mountain on the high left benches, public galleries above, statues of ancient lawgivers, a long hall lit from high windows."
+  },
+  {
+   "id": "cordeliers_club",
+   "name": "The Cordeliers Club",
+   "kind": "assembly",
+   "tags": [
+    "landmark",
+    "public",
+    "club",
+    "size:huge",
+    "serves:assembly_hall",
+    "serves:club"
+   ],
+   "story": "cordeliers_club",
+   "size": [
+    12,
+    22,
+    9.5
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1.3
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_tribune",
+     "label": "The tribune",
+     "pos": [
+      -0.6,
+      0,
+      -9.8
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_president",
+     "label": "Before the president's desk",
+     "pos": [
+      0,
+      0,
+      -18
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 14124,
+   "bytes": 1205512,
+   "baked": true,
+   "file": "cordeliers_club.glb",
+   "sources": "the Cordeliers Club in the Gothic chapel/refectory of the Franciscan convent: pointed windows, a timber ceiling, benches, the tribune, busts of Marat (the club kept his heart in an urn after July 1793) and Brutus."
+  },
+  {
+   "id": "darnay_cell",
+   "name": "Prison cell",
+   "kind": "prison_cell",
+   "tags": [
+    "prison",
+    "size:small",
+    "serves:prison_cell",
+    "story"
+   ],
+   "story": "darnay_cell",
+   "size": [
+    3,
+    4,
+    2.9
+   ],
+   "spawn": {
+    "pos": [
+     0.6,
+     0,
+     -0.8
+    ],
+    "yaw": 0.35
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "locked",
+     "label": "The cell door",
+     "wall": "front",
+     "pos": [
+      0.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bed",
+     "label": "Straw mattress",
+     "pos": [
+      -0.9,
+      0,
+      -2
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      0.9,
+      0,
+      -2.45
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 6784,
+   "bytes": 343012,
+   "baked": true,
+   "file": "darnay_cell.glb",
+   "sources": "La Force cell (ATOTC 3.1: 'a chair, a table, and a straw mattress'; five paces by four and a half). Rubble walls with lime wash, barrel vault, a high barred window, an iron-bound door with a judas."
+  },
+  {
+   "id": "defarge_upstairs",
+   "name": "The garret above Defarge's",
+   "kind": "lodging",
+   "tags": [
+    "story",
+    "home",
+    "size:small"
+   ],
+   "story": "defarge_upstairs",
+   "size": [
+    4.2,
+    5.2,
+    2.7
+   ],
+   "spawn": {
+    "pos": [
+     1.2,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:defarge_wine_shop",
+     "label": "Down to the wine shop",
+     "wall": "front",
+     "pos": [
+      1.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bench",
+     "label": "The shoemaker's bench",
+     "pos": [
+      -1.3,
+      0,
+      -2
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      0.6,
+      0,
+      -2.8
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 5730,
+   "bytes": 368084,
+   "baked": true,
+   "file": "defarge_upstairs.glb",
+   "sources": "ATOTC 1.5-1.6: the garret at the top of Defarge's house where Doctor Manette sat making shoes ('the garret... a small, dim room'), reached by the stair from the wine shop. In 1793 the Defarges keep their rooms up here: the old shoemaker's bench is still in the corner; Madame's knitting basket on the table."
+  },
+  {
+   "id": "defarge_wine_shop",
+   "name": "Defarge's wine shop",
+   "kind": "wine_shop",
+   "tags": [
+    "story",
+    "trade:wine_seller"
+   ],
+   "story": "defarge_wine_shop",
+   "size": [
+    7.5,
+    8,
+    3.2
+   ],
+   "spawn": {
+    "pos": [
+     1.65,
+     0,
+     -0.9
+    ],
+    "yaw": 0.45
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.65,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_stair",
+     "target": "room:defarge_upstairs",
+     "label": "Stairs up to the Defarges' rooms",
+     "wall": "right",
+     "pos": [
+      3.17,
+      0,
+      -3.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      -1.75,
+      0,
+      -3.36
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      1.5,
+      0,
+      -2.2
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_madame",
+     "label": "Madame Defarge knits here",
+     "pos": [
+      -3.15,
+      0,
+      -3.36
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "tris": 34702,
+   "bytes": 1479512,
+   "baked": true,
+   "file": "defarge_wine_shop.glb",
+   "sources": null
+  },
+  {
+   "id": "draper",
+   "name": "Draper's shop",
+   "kind": "shop",
+   "tags": [
+    "trade:draper",
+    "trade:mercer",
+    "trade:tailor",
+    "trade:clothes",
+    "size:medium",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    5.6,
+    7.2,
+    3.3
+   ],
+   "spawn": {
+    "pos": [
+     1.8,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.8,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.2,
+      0,
+      -4
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 16140,
+   "bytes": 891580,
+   "baked": true,
+   "file": "draper.glb",
+   "sources": "draper / mercer (marchand drapier, mercier): bolts of wool and linen on shelves to the ceiling, a long measuring counter with the aune (1.188 m), cloth unrolled, a mirror and chairs for customers."
+  },
+  {
+   "id": "fine_shop",
+   "name": "A shop of fine wares",
+   "kind": "shop",
+   "tags": [
+    "trade:wigmaker",
+    "trade:perruquier",
+    "trade:perfumer",
+    "trade:glover",
+    "trade:hatter",
+    "trade:fan_maker",
+    "trade:clockmaker",
+    "trade:goldsmith",
+    "trade:jeweller",
+    "trade:tobacconist",
+    "size:small",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    4.8,
+    6,
+    3.2
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      -0.1,
+      0,
+      -2.55
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_shopkeeper",
+     "label": "Behind the counter",
+     "pos": [
+      -0.1,
+      0,
+      -4
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_chair",
+     "label": "Chair",
+     "pos": [
+      1.9,
+      0,
+      -2.2
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 41144,
+   "bytes": 557580,
+   "baked": false,
+   "file": "fine_shop.glb",
+   "sources": null
+  },
+  {
+   "id": "forger_workshop",
+   "name": "The forger's back room",
+   "kind": "workshop",
+   "tags": [
+    "trade:engraver",
+    "trade:forger",
+    "secret",
+    "size:small"
+   ],
+   "story": null,
+   "size": [
+    5.2,
+    6.4,
+    3
+   ],
+   "spawn": {
+    "pos": [
+     -1.6,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:bookseller_printer",
+     "label": "Through to the shop",
+     "wall": "front",
+     "pos": [
+      -1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "street",
+     "label": "Out by the back door to the alley",
+     "wall": "back",
+     "pos": [
+      1.5,
+      0,
+      -5.7
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_press",
+     "label": "At the press",
+     "pos": [
+      -0.8,
+      0,
+      -3.5
+     ],
+     "yaw": 0.524
+    },
+    {
+     "name": "spot_bench",
+     "label": "The engraver's bench",
+     "pos": [
+      1.55,
+      0,
+      -1.7
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "The forger's table",
+     "pos": [
+      0.6,
+      0,
+      -1.95
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_cases",
+     "label": "At the type cases",
+     "pos": [
+      -1.45,
+      0,
+      -2.4
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_ink",
+     "label": "The ink block",
+     "pos": [
+      -0.2,
+      0,
+      -5
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 16122,
+   "bytes": 1147500,
+   "baked": true,
+   "file": "forger_workshop.glb",
+   "sources": null
+  },
+  {
+   "id": "glazier_gilder",
+   "name": "A glazier's and gilder's workshop",
+   "kind": "shop",
+   "tags": [
+    "shop",
+    "workshop",
+    "size:small",
+    "serves:glazier",
+    "serves:gilder"
+   ],
+   "story": null,
+   "size": [
+    5.5,
+    7,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "The cutting table",
+     "pos": [
+      -0.5,
+      0,
+      -2.5
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_frames",
+     "label": "The frames",
+     "pos": [
+      1.95,
+      0,
+      -3.7
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_shop",
+     "label": "In the shop",
+     "pos": [
+      0.8,
+      0,
+      -1.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 5172,
+   "bytes": 343984,
+   "baked": true,
+   "file": "glazier_gilder.glb",
+   "sources": null
+  },
+  {
+   "id": "grocer",
+   "name": "Grocer's shop",
+   "kind": "shop",
+   "tags": [
+    "trade:grocer",
+    "trade:epicier",
+    "trade:chandler",
+    "trade:general",
+    "size:small",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    5,
+    6.2,
+    3
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      0.3,
+      0,
+      -1.7
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 42936,
+   "bytes": 1662400,
+   "baked": true,
+   "file": "grocer.glb",
+   "sources": null
+  },
+  {
+   "id": "guard_room",
+   "name": "Guard room",
+   "kind": "guard_room",
+   "tags": [
+    "military",
+    "trade:guard",
+    "size:medium",
+    "serves:guard_room",
+    "serves:toll_office"
+   ],
+   "story": null,
+   "size": [
+    6.2,
+    6.6,
+    3.2
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      0.4,
+      0,
+      -2
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_rack",
+     "label": "Musket rack",
+     "pos": [
+      -2.5,
+      0,
+      -2.2
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 6930,
+   "bytes": 654624,
+   "baked": true,
+   "file": "guard_room.glb",
+   "sources": "guard room (corps de garde) of the National Guard section post: musket rack, plank bed, stove, drum, a table with cards and a candle, coats and hats on pegs, the order of the day pinned up."
+  },
+  {
+   "id": "hospital_ward",
+   "name": "Hospital ward",
+   "kind": "hospital",
+   "tags": [
+    "institution",
+    "trade:hospital",
+    "size:huge",
+    "serves:hospital_ward",
+    "serves:hospital"
+   ],
+   "story": null,
+   "size": [
+    9,
+    22,
+    5.5
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_aisle",
+     "label": "The aisle",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 45972,
+   "bytes": 2536324,
+   "baked": true,
+   "file": "hospital_ward.glb",
+   "sources": "hospital ward (salle of the Hotel-Dieu, Charite, or a military hospital): curtained beds in two rows along the walls, a central aisle, tall windows, a stove, an altar at the far end (still there in 1793), tables with bowls and jugs. Ward size per Tenon's 1788 report: 7-9 m wide, 20-40 m long."
+  },
+  {
+   "id": "inn_bedroom",
+   "name": "Inn bedroom",
+   "kind": "bedroom",
+   "tags": [
+    "trade:inn",
+    "home",
+    "class:middling",
+    "size:small",
+    "serves:inn",
+    "serves:lodging"
+   ],
+   "story": null,
+   "size": [
+    4,
+    4.6,
+    2.8
+   ],
+   "spawn": {
+    "pos": [
+     1.2,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:inn_common",
+     "label": "Down to the common room",
+     "wall": "front",
+     "pos": [
+      1.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bed",
+     "label": "Bed",
+     "pos": [
+      -1,
+      0,
+      -2.9
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 8686,
+   "bytes": 426132,
+   "baked": true,
+   "file": "inn_bedroom.glb",
+   "sources": null
+  },
+  {
+   "id": "inn_common",
+   "name": "Inn common room",
+   "kind": "inn",
+   "tags": [
+    "trade:inn",
+    "trade:aubergiste",
+    "trade:hotel_garni",
+    "size:large",
+    "serves:inn"
+   ],
+   "story": null,
+   "size": [
+    8,
+    8.4,
+    3.2
+   ],
+   "spawn": {
+    "pos": [
+     2.7,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      2.7,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_stair",
+     "target": "room:inn_bedroom",
+     "label": "Up to the rooms",
+     "wall": "right",
+     "pos": [
+      3.45,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_hearth",
+     "label": "By the fire",
+     "pos": [
+      -2.8,
+      0,
+      -4
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      -1.2,
+      0,
+      -2
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 19958,
+   "bytes": 1178028,
+   "baked": true,
+   "file": "inn_common.glb",
+   "sources": null
+  },
+  {
+   "id": "ironmonger",
+   "name": "An ironmonger's shop",
+   "kind": "shop",
+   "tags": [
+    "shop",
+    "size:small",
+    "serves:ironmonger"
+   ],
+   "story": null,
+   "size": [
+    5,
+    6.5,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     1.4,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.4,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "At the counter",
+     "pos": [
+      -0.6,
+      0,
+      -2.85
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_shopkeeper",
+     "label": "The ironmonger",
+     "pos": [
+      -0.6,
+      0,
+      -4.3
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "tris": 28936,
+   "bytes": 1277772,
+   "baked": true,
+   "file": "ironmonger.glb",
+   "sources": null
+  },
+  {
+   "id": "jacobin_club",
+   "name": "The Jacobin Club",
+   "kind": "assembly",
+   "tags": [
+    "landmark",
+    "public",
+    "club",
+    "size:huge",
+    "serves:assembly_hall",
+    "serves:club"
+   ],
+   "story": "jacobin_club",
+   "size": [
+    13,
+    24,
+    9
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1.3
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_tribune",
+     "label": "The tribune",
+     "pos": [
+      -0.1,
+      0,
+      -10.8
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_president",
+     "label": "Before the president's desk",
+     "pos": [
+      0,
+      0,
+      -20
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 21242,
+   "bytes": 1223016,
+   "baked": true,
+   "file": "jacobin_club.glb",
+   "sources": "the Jacobin Club in the library of the Dominican convent, rue Saint-Honore (meeting there from 1791): a long barrel-vaulted hall, benches rising along both sides, the president's desk at the end under the bust of Marat (after July 1793), the tribune in the middle of one side, the public gallery at the end."
+  },
+  {
+   "id": "la_force_greffe",
+   "name": "La Force: the greffe",
+   "kind": "prison",
+   "tags": [
+    "story",
+    "prison",
+    "size:medium"
+   ],
+   "story": "la_force",
+   "size": [
+    5.6,
+    6.6,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out through the gate",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:darnay_cell",
+     "label": "Into the prison (Darnay's cell)",
+     "wall": "back",
+     "pos": [
+      -1.2,
+      0,
+      -5.9
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_desk",
+     "label": "The gaoler's register",
+     "pos": [
+      -0.8,
+      0,
+      -2
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 9396,
+   "bytes": 398304,
+   "baked": true,
+   "file": "la_force_greffe.glb",
+   "sources": "La Force, the greffe (registry) at the gate on rue du Roi-de-Sicile (ATOTC 3.1: the gaoler writes Darnay into his book; 3.6: 'the Evening Paper at La Force'): vaulted stone office, the turnkeys' desk with the registers, a rail, benches, a board of keys, a barred window, the iron-bound door into the prison."
+  },
+  {
+   "id": "lorry_rooms",
+   "name": "Mr Lorry's rooms",
+   "kind": "lodging",
+   "tags": [
+    "story",
+    "home",
+    "class:middling",
+    "size:medium"
+   ],
+   "story": "lorry_rooms",
+   "size": [
+    5.2,
+    6,
+    3.3
+   ],
+   "spawn": {
+    "pos": [
+     1.7,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:tellson_bank",
+     "label": "Down to the banking room",
+     "wall": "front",
+     "pos": [
+      1.7,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_fire",
+     "label": "Mr Lorry's chair by the fire",
+     "pos": [
+      -1.4,
+      0,
+      -2.6
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "The supper table",
+     "pos": [
+      0.5,
+      0,
+      -2.35
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 15318,
+   "bytes": 907972,
+   "baked": true,
+   "file": "lorry_rooms.glb",
+   "sources": "ATOTC 3.2, 3.8, 3.12: Mr Lorry's rooms at Tellson's Paris house, where he sits by the fire, receives Carton and Barsad, and keeps the papers ready for the flight: a bachelor's sitting room and office, a bed in an alcove."
+  },
+  {
+   "id": "manette_lodging",
+   "name": "Lucie's lodging (the Manettes' rooms)",
+   "kind": "lodging",
+   "tags": [
+    "story",
+    "home",
+    "class:middling",
+    "size:medium"
+   ],
+   "story": "manette_lodging",
+   "size": [
+    5.8,
+    6.4,
+    3.1
+   ],
+   "spawn": {
+    "pos": [
+     1.9,
+     0,
+     -0.8
+    ],
+    "yaw": 0.4
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Down to the courtyard gate",
+     "wall": "front",
+     "pos": [
+      1.9,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "locked",
+     "label": "The bedroom",
+     "wall": "left",
+     "pos": [
+      -2.2,
+      0,
+      -5.4
+     ],
+     "yaw": -4.712
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_fire",
+     "label": "By the fire",
+     "pos": [
+      -0.6,
+      0,
+      -4.6
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_couch",
+     "label": "The couch",
+     "pos": [
+      -1.9,
+      0,
+      -2.4
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 24836,
+   "bytes": 1282024,
+   "baked": true,
+   "file": "manette_lodging.glb",
+   "sources": "ATOTC 3.3, 3.7, 3.11: Lucie's lodging, 'up a staircase from a gateway' in a quiet by-street near the Bank: the Doctor's rooms where the family wait by the fire before the arrest; Carton lays Lucie on a couch. Hired rooms of a respectable house: painted panelling, tomette floor, a modest fire, closed blinds."
+  },
+  {
+   "id": "mont_de_piete",
+   "name": "The Mont-de-Piete (the pawn office)",
+   "kind": "office",
+   "tags": [
+    "public",
+    "trade:pawnbroker",
+    "trade:mont_de_piete",
+    "size:medium",
+    "serves:office",
+    "serves:public_office"
+   ],
+   "story": null,
+   "size": [
+    7,
+    8,
+    3.8
+   ],
+   "spawn": {
+    "pos": [
+     2.2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      2.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "At the grille",
+     "pos": [
+      -1.7,
+      0,
+      -2.65
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_clerk",
+     "label": "The clerk's place",
+     "pos": [
+      -1.7,
+      0,
+      -4.15
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_desk",
+     "label": "The clerk's desk",
+     "pos": [
+      2.6,
+      0,
+      -5.4
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_bench",
+     "label": "The bench",
+     "pos": [
+      -2.9,
+      0,
+      -1.9
+     ],
+     "yaw": -1.571
+    }
+   ],
+   "tris": 35706,
+   "bytes": 1470048,
+   "baked": true,
+   "file": "mont_de_piete.glb",
+   "sources": null
+  },
+  {
+   "id": "notre_dame_nave",
+   "name": "Notre-Dame (Temple of Reason)",
+   "kind": "church",
+   "tags": [
+    "landmark",
+    "worship",
+    "public",
+    "size:huge",
+    "serves:cathedral"
+   ],
+   "story": "notre_dame",
+   "size": [
+    24,
+    48,
+    33
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -2.5
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out by the west door (between the towers)",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_mountain",
+     "label": "Before the Mountain and the flame of Truth",
+     "pos": [
+      0,
+      0,
+      -31.5
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_nave",
+     "label": "The nave",
+     "pos": [
+      0,
+      0,
+      -12
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 39506,
+   "bytes": 2373044,
+   "baked": true,
+   "file": "notre_dame_nave.glb",
+   "sources": "Notre-Dame, the nave as the Temple of Reason (from 10 Nov 1793; Temple of the Supreme Being from June 1794): central vessel 12 m wide, vaults at 33 m, round piers, galleries, clerestory, the west rose; the 18th-century canons had put clear glass in the nave windows (1741-56); the Festival of Reason built a Mountain with a small round Temple of Philosophy and a flame of Truth. Eight bays of the nave modelled at full height."
+  },
+  {
+   "id": "office_bureau",
+   "name": "Office (bureau)",
+   "kind": "office",
+   "tags": [
+    "public",
+    "trade:office",
+    "trade:notary",
+    "trade:lawyer",
+    "trade:merchant",
+    "size:medium",
+    "serves:office",
+    "serves:public_office",
+    "serves:bank"
+   ],
+   "story": null,
+   "size": [
+    5.6,
+    6.4,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     1.7,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out",
+     "wall": "front",
+     "pos": [
+      1.7,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_desk",
+     "label": "Desk",
+     "pos": [
+      1,
+      0,
+      -4.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 8716,
+   "bytes": 647176,
+   "baked": true,
+   "file": "office_bureau.glb",
+   "sources": null
+  },
+  {
+   "id": "poor_lodging",
+   "name": "Poor lodging",
+   "kind": "lodging",
+   "tags": [
+    "home",
+    "class:poor",
+    "size:small",
+    "serves:lodging",
+    "serves:home"
+   ],
+   "story": null,
+   "size": [
+    3.8,
+    4.4,
+    2.65
+   ],
+   "spawn": {
+    "pos": [
+     1.1,
+     0,
+     -0.75
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Down to the street",
+     "wall": "front",
+     "pos": [
+      1.1,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bed",
+     "label": "Bed",
+     "pos": [
+      -1.2,
+      0,
+      -2.6
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      0.55,
+      0,
+      -2.7
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 6374,
+   "bytes": 414272,
+   "baked": true,
+   "file": "poor_lodging.glb",
+   "sources": null
+  },
+  {
+   "id": "prison_cell",
+   "name": "Prison cell",
+   "kind": "prison_cell",
+   "tags": [
+    "prison",
+    "size:small",
+    "serves:prison_cell"
+   ],
+   "story": null,
+   "size": [
+    3,
+    4,
+    2.9
+   ],
+   "spawn": {
+    "pos": [
+     0.6,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "locked",
+     "label": "The cell door",
+     "wall": "front",
+     "pos": [
+      0.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bed",
+     "label": "Straw mattress",
+     "pos": [
+      -0.9,
+      0,
+      -2
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      0.9,
+      0,
+      -2.45
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 6784,
+   "bytes": 343084,
+   "baked": true,
+   "file": "prison_cell.glb",
+   "sources": "La Force cell (ATOTC 3.1: 'a chair, a table, and a straw mattress'; five paces by four and a half). Rubble walls with lime wash, barrel vault, a high barred window, an iron-bound door with a judas."
+  },
+  {
+   "id": "prison_common",
+   "name": "Prisoners' common room",
+   "kind": "prison",
+   "tags": [
+    "prison",
+    "size:large",
+    "serves:prison_common"
+   ],
+   "story": null,
+   "size": [
+    9,
+    12,
+    4.4
+   ],
+   "spawn": {
+    "pos": [
+     2.5,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "locked",
+     "label": "The guarded door",
+     "wall": "front",
+     "pos": [
+      2.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      -2.4,
+      0,
+      -2.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 13592,
+   "bytes": 686300,
+   "baked": true,
+   "file": "prison_common.glb",
+   "sources": "prisoners' common room (chauffoir / salle commune of La Force, the Conciergerie, Saint-Lazare): groin vaults on stone, barred windows high up, benches and tables, straw, a stove, buckets. Up to hundreds shared such rooms in 1794."
+  },
+  {
+   "id": "prison_yard",
+   "name": "La Force: the prison yard",
+   "kind": "prison",
+   "tags": [
+    "prison",
+    "outdoor",
+    "size:large"
+   ],
+   "story": null,
+   "size": [
+    12,
+    16,
+    9
+   ],
+   "spawn": {
+    "pos": [
+     1.5,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:la_force_greffe",
+     "label": "Through the wicket to the greffe",
+     "wall": "front",
+     "pos": [
+      1.5,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:prison_common",
+     "label": "Into the prisoners' common room",
+     "wall": "left",
+     "pos": [
+      -5.3,
+      0,
+      -11
+     ],
+     "yaw": -4.712
+    },
+    {
+     "name": "exit_2",
+     "target": "room:prison_cell",
+     "label": "Up the stair to the cells",
+     "wall": "back",
+     "pos": [
+      3.2,
+      0,
+      -15.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_pump",
+     "label": "At the pump",
+     "pos": [
+      2.2,
+      0,
+      -6.6
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_bench",
+     "label": "The bench in the court",
+     "pos": [
+      3,
+      0,
+      -4
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_gallery",
+     "label": "Under the gallery",
+     "pos": [
+      -4.6,
+      0,
+      -6
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_walk",
+     "label": "Walking the court",
+     "pos": [
+      -0.4,
+      0,
+      -10.4
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_gate",
+     "label": "By the gate",
+     "pos": [
+      1.5,
+      0,
+      -1.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 15368,
+   "bytes": 864160,
+   "baked": true,
+   "file": "prison_yard.glb",
+   "sources": null
+  },
+  {
+   "id": "prosecutor_office",
+   "name": "The public prosecutor's office",
+   "kind": "office",
+   "tags": [
+    "public",
+    "courtroom",
+    "size:medium",
+    "serves:office",
+    "serves:prosecutor"
+   ],
+   "story": null,
+   "size": [
+    6,
+    7,
+    4.2
+   ],
+   "spawn": {
+    "pos": [
+     -1.8,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Down the stair to the courtyard",
+     "wall": "front",
+     "pos": [
+      -1.8,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:tribunal_antechamber",
+     "label": "To the Tribunal's antechamber",
+     "wall": "left",
+     "pos": [
+      -2.3,
+      0,
+      -5.4
+     ],
+     "yaw": -4.712
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_desk",
+     "label": "Before the prosecutor's desk",
+     "pos": [
+      0.6,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_prosecutor",
+     "label": "The public prosecutor's chair",
+     "pos": [
+      0.6,
+      0,
+      -5.5
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_clerk",
+     "label": "The clerk's table",
+     "pos": [
+      -1.7,
+      0,
+      -4.2
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "spot_files",
+     "label": "The pigeon-holes of dossiers",
+     "pos": [
+      0.6,
+      0,
+      -6.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 18448,
+   "bytes": 1138372,
+   "baked": true,
+   "file": "prosecutor_office.glb",
+   "sources": null
+  },
+  {
+   "id": "public_safety",
+   "name": "The Committee of Public Safety",
+   "kind": "committee",
+   "tags": [
+    "landmark",
+    "public",
+    "size:medium",
+    "serves:committee_room"
+   ],
+   "story": "public_safety",
+   "size": [
+    8,
+    10,
+    4.6
+   ],
+   "spawn": {
+    "pos": [
+     2.4,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:convention_hall",
+     "label": "To the Convention",
+     "wall": "front",
+     "pos": [
+      2.4,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "At the green table",
+     "pos": [
+      0,
+      0,
+      -4.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 23364,
+   "bytes": 1013648,
+   "baked": true,
+   "file": "public_safety.glb",
+   "sources": "the Committee of Public Safety in the Pavillon de Flore of the Tuileries (the 'pavillon de l'Egalite'): the members around a table covered in green cloth, piles of reports and decrees to sign, Carnot's war maps, candles burning through the night, the chimneypiece and the clock; a door to the Convention's hall."
+  },
+  {
+   "id": "section_assembly",
+   "name": "The section's assembly hall",
+   "kind": "assembly",
+   "tags": [
+    "public",
+    "club",
+    "size:huge",
+    "serves:assembly_hall",
+    "serves:club",
+    "section"
+   ],
+   "story": null,
+   "size": [
+    12,
+    20,
+    8.5
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1.3
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_tribune",
+     "label": "The tribune",
+     "pos": [
+      -0.6,
+      0,
+      -8.8
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_president",
+     "label": "Before the president's desk",
+     "pos": [
+      0,
+      0,
+      -16
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 14088,
+   "bytes": 1253372,
+   "baked": true,
+   "file": "section_assembly.glb",
+   "sources": null
+  },
+  {
+   "id": "section_committee",
+   "name": "Section committee room",
+   "kind": "committee",
+   "tags": [
+    "public",
+    "trade:section",
+    "size:medium",
+    "serves:committee_room",
+    "serves:section"
+   ],
+   "story": null,
+   "size": [
+    7,
+    8,
+    4
+   ],
+   "spawn": {
+    "pos": [
+     2.2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      2.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "The committee table",
+     "pos": [
+      -0.6,
+      0,
+      -5
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_barre",
+     "label": "At the bar",
+     "pos": [
+      -0.6,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 12472,
+   "bytes": 735308,
+   "baked": true,
+   "file": "section_committee.glb",
+   "sources": null
+  },
+  {
+   "id": "smithy",
+   "name": "Smithy",
+   "kind": "workshop",
+   "tags": [
+    "trade:smith",
+    "trade:farrier",
+    "trade:locksmith",
+    "trade:metal",
+    "size:medium",
+    "serves:smithy",
+    "serves:workshop"
+   ],
+   "story": null,
+   "size": [
+    6,
+    7,
+    3.8
+   ],
+   "spawn": {
+    "pos": [
+     1.2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_anvil",
+     "label": "The anvil",
+     "pos": [
+      -0.6,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 5142,
+   "bytes": 512764,
+   "baked": true,
+   "file": "smithy.glb",
+   "sources": null
+  },
+  {
+   "id": "stable",
+   "name": "Stable",
+   "kind": "stable",
+   "tags": [
+    "trade:stable",
+    "trade:carter",
+    "trade:post_house",
+    "trade:livery",
+    "size:large",
+    "serves:stable"
+   ],
+   "story": null,
+   "size": [
+    8,
+    7,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the yard",
+     "wall": "front",
+     "pos": [
+      2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_stall",
+     "label": "Stalls",
+     "pos": [
+      -3,
+      0,
+      -3.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 6600,
+   "bytes": 632660,
+   "baked": true,
+   "file": "stable.glb",
+   "sources": "stable (ecurie) of an inn, a carter or a post house: stalls with mangers and hay racks, an aisle, straw, saddles and harness on pegs, a hay pile; cobbled or earth floor, a wide carriage door."
+  },
+  {
+   "id": "stairwell_landing",
+   "name": "Stairwell and landing",
+   "kind": "stairwell",
+   "tags": [
+    "home",
+    "circulation",
+    "size:small",
+    "serves:stairwell",
+    "serves:home",
+    "serves:lodging"
+   ],
+   "story": null,
+   "size": [
+    4.4,
+    6.4,
+    6.4
+   ],
+   "spawn": {
+    "pos": [
+     1.2,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "locked",
+     "label": "First-floor apartment (left)",
+     "wall": "back",
+     "pos": [
+      1,
+      3.1,
+      -5.7
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "exit_2",
+     "target": "locked",
+     "label": "First-floor apartment (right)",
+     "wall": "right",
+     "pos": [
+      -0.85,
+      0,
+      -0.6
+     ],
+     "yaw": 3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_landing",
+     "label": "The landing",
+     "pos": [
+      0.8,
+      3.1,
+      -5.4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 6448,
+   "bytes": 619652,
+   "baked": true,
+   "file": "stairwell_landing.glb",
+   "sources": "staircase of a Paris apartment house (escalier): stone ground floor, a wooden stair with a wrought-iron rail up to the first-floor landing with two apartment doors, a window on the courtyard. Serves every 'upstairs' door."
+  },
+  {
+   "id": "surete_generale",
+   "name": "The Committee of General Security",
+   "kind": "committee",
+   "tags": [
+    "landmark",
+    "public",
+    "size:medium",
+    "serves:committee_room"
+   ],
+   "story": "surete_generale",
+   "size": [
+    7,
+    9,
+    4.2
+   ],
+   "spawn": {
+    "pos": [
+     2,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out",
+     "wall": "front",
+     "pos": [
+      2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_table",
+     "label": "At the green table",
+     "pos": [
+      0,
+      0,
+      -3.82
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 17132,
+   "bytes": 928336,
+   "baked": true,
+   "file": "surete_generale.glb",
+   "sources": "the Committee of General Security (police and arrests) in the Hotel de Brionne: a plainer committee room, cabinets of dossiers and denunciations, the long table, the clock."
+  },
+  {
+   "id": "tavern",
+   "name": "Tavern (cabaret)",
+   "kind": "tavern",
+   "tags": [
+    "trade:cabaret",
+    "trade:traiteur",
+    "trade:tavern",
+    "trade:gargote",
+    "size:medium",
+    "serves:wine_shop",
+    "serves:inn"
+   ],
+   "story": null,
+   "size": [
+    7.2,
+    8.4,
+    3
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.8
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_hearth",
+     "label": "The hearth",
+     "pos": [
+      -1.2,
+      0,
+      -6.8
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      1.4,
+      0,
+      -2
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 13596,
+   "bytes": 916724,
+   "baked": true,
+   "file": "tavern.glb",
+   "sources": null
+  },
+  {
+   "id": "tellson_bank",
+   "name": "Tellson's banking room (Paris)",
+   "kind": "bank",
+   "tags": [
+    "story",
+    "serves:bank",
+    "serves:office",
+    "size:large"
+   ],
+   "story": "tellson_bank",
+   "size": [
+    7,
+    8.5,
+    3.8
+   ],
+   "spawn": {
+    "pos": [
+     2.2,
+     0,
+     -0.9
+    ],
+    "yaw": 0.35
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the courtyard",
+     "wall": "front",
+     "pos": [
+      2.2,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:lorry_rooms",
+     "label": "Stairs to Mr Lorry's rooms",
+     "wall": "left",
+     "pos": [
+      -2.8,
+      0,
+      -6.6
+     ],
+     "yaw": -4.712
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "The counter",
+     "pos": [
+      0.4,
+      0,
+      -5
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_fire",
+     "label": "Mr Lorry's chair by the fire",
+     "pos": [
+      -2.4,
+      0,
+      -3
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_desk",
+     "label": "Clerk's desk",
+     "pos": [
+      -2.2,
+      0,
+      -7.75
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "tris": 21992,
+   "bytes": 1047844,
+   "baked": true,
+   "file": "tellson_bank.glb",
+   "sources": null
+  },
+  {
+   "id": "theatre_foyer",
+   "name": "A theatre foyer",
+   "kind": "theatre",
+   "tags": [
+    "public",
+    "size:large",
+    "serves:theatre"
+   ],
+   "story": null,
+   "size": [
+    8,
+    9,
+    5
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "locked",
+     "label": "The doors to the house",
+     "wall": "back",
+     "pos": [
+      0,
+      0,
+      -8.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_box_office",
+     "label": "At the box office",
+     "pos": [
+      -2.2,
+      0,
+      -3
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_cashier",
+     "label": "The box-office keeper",
+     "pos": [
+      -3.6,
+      0,
+      -3
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_banquette",
+     "label": "The banquettes",
+     "pos": [
+      3.3,
+      0,
+      -4.4
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_doors",
+     "label": "Before the doors to the house",
+     "pos": [
+      0,
+      0,
+      -7.8
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_lemonade",
+     "label": "The lemonade-seller's table",
+     "pos": [
+      -2.8,
+      0,
+      -6.6
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 18194,
+   "bytes": 868004,
+   "baked": true,
+   "file": "theatre_foyer.glb",
+   "sources": null
+  },
+  {
+   "id": "tribunal",
+   "name": "The Revolutionary Tribunal",
+   "kind": "courtroom",
+   "tags": [
+    "story",
+    "landmark",
+    "public",
+    "size:huge"
+   ],
+   "story": "tribunal",
+   "size": [
+    14,
+    20,
+    9
+   ],
+   "spawn": {
+    "pos": [
+     0,
+     0,
+     -1.2
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the Palais",
+     "wall": "front",
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:conciergerie_corridor",
+     "label": "The prisoners' door",
+     "wall": "left",
+     "pos": [
+      -6.3,
+      0,
+      -14.5
+     ],
+     "yaw": -4.712
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_dock",
+     "label": "The dock (the accused)",
+     "pos": [
+      -3,
+      0.9,
+      -7.2
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_bench",
+     "label": "Before the judges' bench",
+     "pos": [
+      0,
+      0,
+      -15.6
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_public",
+     "label": "Among the public",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 32772,
+   "bytes": 2055304,
+   "baked": true,
+   "file": "tribunal.glb",
+   "sources": "the Revolutionary Tribunal in the salle de la Liberte (former Grand'Chambre of the Parlement, Palais de Justice): judges in plumed hats on a raised bench, the public prosecutor's table, the jury's benches, the accused on tiered benches behind a rail (ATOTC 3.6, 3.9-3.11: 'the dock'), the public crowded behind the barrier. Tall windows on the courtyard side, carved and gilded coffered ceiling, busts of Brutus and Marat."
+  },
+  {
+   "id": "tribunal_antechamber",
+   "name": "The Tribunal's antechamber",
+   "kind": "prison",
+   "tags": [
+    "prison",
+    "courtroom",
+    "public",
+    "size:medium"
+   ],
+   "story": null,
+   "size": [
+    6,
+    12,
+    4.2
+   ],
+   "spawn": {
+    "pos": [
+     -1.6,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "room:conciergerie_corridor",
+     "label": "Down the stairs to the Conciergerie",
+     "wall": "front",
+     "pos": [
+      -1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    },
+    {
+     "name": "exit_1",
+     "target": "room:tribunal",
+     "label": "Into the hall of the Tribunal",
+     "wall": "back",
+     "pos": [
+      0.4,
+      0,
+      -11.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_wait_1",
+     "label": "Waiting on the bench",
+     "pos": [
+      -2.55,
+      0,
+      -2.6
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_wait_2",
+     "label": "Waiting on the bench",
+     "pos": [
+      -2.55,
+      0,
+      -5
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_wait_3",
+     "label": "Waiting on the bench",
+     "pos": [
+      -2.55,
+      0,
+      -7.4
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_queue",
+     "label": "Called to the hall",
+     "pos": [
+      -0.8,
+      0,
+      -9.9
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_clerk",
+     "label": "Before the clerk's list",
+     "pos": [
+      1.1,
+      0,
+      -4.6
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_gendarmes",
+     "label": "The gendarmes' post",
+     "pos": [
+      1.8,
+      0,
+      -10.3
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_stair",
+     "label": "Up from the Conciergerie",
+     "pos": [
+      -1.6,
+      0,
+      -1
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 12778,
+   "bytes": 737068,
+   "baked": true,
+   "file": "tribunal_antechamber.glb",
+   "sources": null
+  },
+  {
+   "id": "upholsterer_shop",
+   "name": "An upholsterer's workshop",
+   "kind": "shop",
+   "tags": [
+    "shop",
+    "workshop",
+    "size:small",
+    "serves:upholsterer",
+    "serves:saddler"
+   ],
+   "story": null,
+   "size": [
+    5.5,
+    7,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     1.6,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.6,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bench",
+     "label": "The upholsterer's bench",
+     "pos": [
+      -0.6,
+      0,
+      -2.7
+     ],
+     "yaw": 0
+    },
+    {
+     "name": "spot_saddles",
+     "label": "The saddles",
+     "pos": [
+      1.95,
+      0,
+      -4
+     ],
+     "yaw": -1.571
+    },
+    {
+     "name": "spot_shop",
+     "label": "In the shop",
+     "pos": [
+      0.8,
+      0,
+      -1.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 9656,
+   "bytes": 696896,
+   "baked": true,
+   "file": "upholsterer_shop.glb",
+   "sources": null
+  },
+  {
+   "id": "wine_shop",
+   "name": "Wine shop",
+   "kind": "wine_shop",
+   "tags": [
+    "trade:wine_seller",
+    "trade:cabaret",
+    "trade:tavern",
+    "size:medium",
+    "serves:wine_shop",
+    "serves:shop"
+   ],
+   "story": null,
+   "size": [
+    6.6,
+    7.6,
+    3.1
+   ],
+   "spawn": {
+    "pos": [
+     1.452,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.452,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_counter",
+     "label": "Counter",
+     "pos": [
+      -1.3,
+      0,
+      -3.192
+     ],
+     "yaw": 1.571
+    },
+    {
+     "name": "spot_table",
+     "label": "Table",
+     "pos": [
+      1.32,
+      0,
+      -2.06
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 28314,
+   "bytes": 1209336,
+   "baked": true,
+   "file": "wine_shop.glb",
+   "sources": null
+  },
+  {
+   "id": "wood_sawyer_hut",
+   "name": "The wood-sawyer's hut",
+   "kind": "workshop",
+   "tags": [
+    "story",
+    "trade:wood_sawyer",
+    "size:small"
+   ],
+   "story": "wood_sawyer_corner",
+   "size": [
+    3.4,
+    4.2,
+    2.5
+   ],
+   "spawn": {
+    "pos": [
+     0.8,
+     0,
+     -0.7
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the corner by the prison wall",
+     "wall": "front",
+     "pos": [
+      0.8,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_saw",
+     "label": "The 'Little Guillotine' (the saw)",
+     "pos": [
+      0.2,
+      0,
+      -1.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "tris": 3354,
+   "bytes": 293680,
+   "baked": true,
+   "file": "wood_sawyer_hut.glb",
+   "sources": "ATOTC 3.5, 3.14: the wood-sawyer's hut by the prison wall where Lucie waits; he calls his saw 'my Little Guillotine'; Madame Defarge holds her council in his shed. A plank lean-to with an earth floor, a sawhorse with a log, logs and billets stacked, a bench, a shuttered opening."
+  },
+  {
+   "id": "workshop",
+   "name": "Joiner's workshop",
+   "kind": "workshop",
+   "tags": [
+    "trade:joiner",
+    "trade:carpenter",
+    "trade:cabinetmaker",
+    "trade:cooper",
+    "trade:wheelwright",
+    "trade:workshop",
+    "size:medium",
+    "serves:workshop"
+   ],
+   "story": null,
+   "size": [
+    6.4,
+    8,
+    3.4
+   ],
+   "spawn": {
+    "pos": [
+     1.4,
+     0,
+     -0.9
+    ],
+    "yaw": 0
+   },
+   "exits": [
+    {
+     "name": "exit_0",
+     "target": "street",
+     "label": "Out to the street",
+     "wall": "front",
+     "pos": [
+      1.4,
+      0,
+      -0.7
+     ],
+     "yaw": -3.142
+    }
+   ],
+   "spots": [
+    {
+     "name": "spot_bench",
+     "label": "Workbench",
+     "pos": [
+      -2.1,
+      0,
+      -2.6
+     ],
+     "yaw": 1.571
+    }
+   ],
+   "tris": 8820,
+   "bytes": 803432,
+   "baked": true,
+   "file": "workshop.glb",
+   "sources": "joiner's or carpenter's workshop (menuisier, ebeniste; also wheelwrights, coopers): benches, tool boards, planks stacked and leaning, shavings, a wide door to the yard. Saint-Antoine was the furniture-makers' quarter."
+  }
+ ],
+ "textures_bytes": 17595232,
+ "about": "Interiors (INTERIORS agent). Frame: three.js y-up metres, room floor y = 0, entrance wall at z = 0, room towards -z. spawn/exits/spots: pos [x,y,z], yaw = rotation.y (rad; 0 looks down -z). Load with game/web/src/interiors/load.js loadInterior(id).",
+ "credits": "Geometry modelled by script (tools/interiors). Textures: Poly Haven, CC0 (polyhaven.com). Lighting baked with Blender Cycles."
+}

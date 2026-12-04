@@ -1,0 +1,656 @@
+{
+"v": 1,
+"about": "T70: places on game/web/public/ui/map.svg. Units: svg x = city x, svg y = -city y (metres). Built by tools/ui/build_map.py from data/city/v3.",
+"view": [
+-3800,
+-3700,
+8800,
+6320
+],
+"places": [
+{
+"id": "defarge_wine_shop",
+"name": "Defarge's wine shop",
+"kind": "location",
+"x": 2738,
+"y": 71
+},
+{
+"id": "tellson_bank",
+"name": "Tellson's banking room",
+"kind": "location",
+"x": -1269,
+"y": -814
+},
+{
+"id": "la_force",
+"name": "La Force: the greffe",
+"kind": "location",
+"x": 1786,
+"y": -445
+},
+{
+"id": "conciergerie",
+"name": "Conciergerie: the prisoners' corridor",
+"kind": "location",
+"x": 614,
+"y": -465
+},
+{
+"id": "tribunal",
+"name": "Revolutionary Tribunal (salle de la Liberte)",
+"kind": "location",
+"x": 496,
+"y": -422
+},
+{
+"id": "convention",
+"name": "National Convention (Salle des Machines)",
+"kind": "location",
+"x": -341,
+"y": -1118
+},
+{
+"id": "public_safety",
+"name": "Committee of Public Safety",
+"kind": "location",
+"x": -402,
+"y": -988
+},
+{
+"id": "surete_generale",
+"name": "Committee of General Security",
+"kind": "location",
+"x": -215,
+"y": -1185
+},
+{
+"id": "commune",
+"name": "Commune council hall (Hotel de Ville)",
+"kind": "location",
+"x": 1220,
+"y": -437
+},
+{
+"id": "jacobin_club",
+"name": "Jacobin Club (library of the Jacobins)",
+"kind": "location",
+"x": -326,
+"y": -1630
+},
+{
+"id": "cordeliers_club",
+"name": "Cordeliers Club (chapel of the Cordeliers)",
+"kind": "location",
+"x": 374,
+"y": 129
+},
+{
+"id": "departure_barrier",
+"name": "Barriere customs office",
+"kind": "location",
+"x": 1677,
+"y": -3565
+},
+{
+"id": "manette_lodging",
+"name": "Lucie's lodging (Doctor Manette's hired rooms)",
+"kind": "location",
+"x": -1439,
+"y": -357
+},
+{
+"id": "duplay_house",
+"name": "Maison Duplay (Robespierre's lodging)",
+"kind": "location",
+"x": -821,
+"y": -1671
+},
+{
+"id": "desmoulins_lodging",
+"name": "Camille Desmoulins's lodging (rue du Theatre-Francais, now 22 rue de l'Odeon)",
+"kind": "location",
+"x": 147,
+"y": 268
+},
+{
+"id": "section_01",
+"name": "Section Tuileries: revolutionary committee",
+"kind": "location",
+"x": -157,
+"y": -874
+},
+{
+"id": "section_02",
+"name": "Section Champs-Elysees: revolutionary committee",
+"kind": "location",
+"x": -3412,
+"y": -1006
+},
+{
+"id": "section_03",
+"name": "Section Roule: revolutionary committee",
+"kind": "location",
+"x": -1349,
+"y": -2217
+},
+{
+"id": "section_04",
+"name": "Section Palais-Royal: revolutionary committee",
+"kind": "location",
+"x": -388,
+"y": -1526
+},
+{
+"id": "section_05",
+"name": "Section Place-Vendome: revolutionary committee",
+"kind": "location",
+"x": -454,
+"y": -1975
+},
+{
+"id": "section_06",
+"name": "Section La Bibliotheque: revolutionary committee",
+"kind": "location",
+"x": 278,
+"y": -1817
+},
+{
+"id": "section_07",
+"name": "Section La Grange-Bateliere: revolutionary committee",
+"kind": "location",
+"x": 62,
+"y": -2703
+},
+{
+"id": "section_08",
+"name": "Section Louvre: revolutionary committee",
+"kind": "location",
+"x": 555,
+"y": -632
+},
+{
+"id": "section_09",
+"name": "Section L'Oratoire: revolutionary committee",
+"kind": "location",
+"x": 247,
+"y": -1031
+},
+{
+"id": "section_10",
+"name": "Section La Halle-au-Ble: revolutionary committee",
+"kind": "location",
+"x": 339,
+"y": -1254
+},
+{
+"id": "section_11",
+"name": "Section Postes: revolutionary committee",
+"kind": "location",
+"x": 658,
+"y": -1278
+},
+{
+"id": "section_12",
+"name": "Section Place-de-Louis-XIV: revolutionary committee",
+"kind": "location",
+"x": 345,
+"y": -1613
+},
+{
+"id": "section_13",
+"name": "Section Fontaine-Montmorency: revolutionary committee",
+"kind": "location",
+"x": 555,
+"y": -1912
+},
+{
+"id": "section_14",
+"name": "Section Bonne-Nouvelle: revolutionary committee",
+"kind": "location",
+"x": 903,
+"y": -1944
+},
+{
+"id": "section_15",
+"name": "Section Ponceau: revolutionary committee",
+"kind": "location",
+"x": 1350,
+"y": -1849
+},
+{
+"id": "section_16",
+"name": "Section Mauconseil: revolutionary committee",
+"kind": "location",
+"x": 804,
+"y": -1397
+},
+{
+"id": "section_17",
+"name": "Section Marche-des-Innocents: revolutionary committee",
+"kind": "location",
+"x": 710,
+"y": -1046
+},
+{
+"id": "section_18",
+"name": "Section Lombards: revolutionary committee",
+"kind": "location",
+"x": 906,
+"y": -614
+},
+{
+"id": "section_19",
+"name": "Section Arcis: revolutionary committee",
+"kind": "location",
+"x": 943,
+"y": -465
+},
+{
+"id": "section_20",
+"name": "Section Faubourg-Montmartre: revolutionary committee",
+"kind": "location",
+"x": 691,
+"y": -2606
+},
+{
+"id": "section_21",
+"name": "Section Poissonniere: revolutionary committee",
+"kind": "location",
+"x": 1128,
+"y": -2523
+},
+{
+"id": "section_22",
+"name": "Section Bondy: revolutionary committee",
+"kind": "location",
+"x": 2368,
+"y": -2594
+},
+{
+"id": "section_23",
+"name": "Section Temple: revolutionary committee",
+"kind": "location",
+"x": 1928,
+"y": -1930
+},
+{
+"id": "section_24",
+"name": "Section Popincourt: revolutionary committee",
+"kind": "location",
+"x": 3279,
+"y": -598
+},
+{
+"id": "section_25",
+"name": "Section Montreuil: revolutionary committee",
+"kind": "location",
+"x": 3290,
+"y": -1
+},
+{
+"id": "section_26",
+"name": "Section Quinze-Vingts: revolutionary committee",
+"kind": "location",
+"x": 3664,
+"y": 527
+},
+{
+"id": "section_27",
+"name": "Section Gravilliers: revolutionary committee",
+"kind": "location",
+"x": 1563,
+"y": -1621
+},
+{
+"id": "section_28",
+"name": "Section Faubourg-Saint-Denis: revolutionary committee",
+"kind": "location",
+"x": 1537,
+"y": -2561
+},
+{
+"id": "section_29",
+"name": "Section Rue-Beaubourg: revolutionary committee",
+"kind": "location",
+"x": 1354,
+"y": -1189
+},
+{
+"id": "section_30",
+"name": "Section Enfants-Rouges: revolutionary committee",
+"kind": "location",
+"x": 1795,
+"y": -949
+},
+{
+"id": "section_31",
+"name": "Section Roi-de-Sicile: revolutionary committee",
+"kind": "location",
+"x": 1387,
+"y": -477
+},
+{
+"id": "section_32",
+"name": "Section L'Hotel-de-Ville: revolutionary committee",
+"kind": "location",
+"x": 1228,
+"y": -444
+},
+{
+"id": "section_33",
+"name": "Section Place-Royale: revolutionary committee",
+"kind": "location",
+"x": 1959,
+"y": -562
+},
+{
+"id": "section_34",
+"name": "Section L'Arsenal: revolutionary committee",
+"kind": "location",
+"x": 1884,
+"y": -169
+},
+{
+"id": "section_35",
+"name": "Section L'Ile-Saint-Louis: revolutionary committee",
+"kind": "location",
+"x": 1533,
+"y": 108
+},
+{
+"id": "section_36",
+"name": "Section Notre-Dame: revolutionary committee",
+"kind": "location",
+"x": 824,
+"y": -240
+},
+{
+"id": "section_37",
+"name": "Section Henri-IV: revolutionary committee",
+"kind": "location",
+"x": 544,
+"y": -422
+},
+{
+"id": "section_38",
+"name": "Section Invalides: revolutionary committee",
+"kind": "location",
+"x": -1520,
+"y": -830
+},
+{
+"id": "section_39",
+"name": "Section La Fontaine-de-Grenelle: revolutionary committee",
+"kind": "location",
+"x": -1030,
+"y": 82
+},
+{
+"id": "section_40",
+"name": "Section Quatre-Nations: revolutionary committee",
+"kind": "location",
+"x": -101,
+"y": -291
+},
+{
+"id": "section_41",
+"name": "Section Theatre-Francais: revolutionary committee",
+"kind": "location",
+"x": 321,
+"y": 148
+},
+{
+"id": "section_42",
+"name": "Section La Croix-Rouge: revolutionary committee",
+"kind": "location",
+"x": -967,
+"y": -602
+},
+{
+"id": "section_43",
+"name": "Section Luxembourg: revolutionary committee",
+"kind": "location",
+"x": -234,
+"y": 299
+},
+{
+"id": "section_44",
+"name": "Section Thermes-de-Julien: revolutionary committee",
+"kind": "location",
+"x": 532,
+"y": 238
+},
+{
+"id": "section_45",
+"name": "Section Sainte-Genevieve: revolutionary committee",
+"kind": "location",
+"x": 659,
+"y": 628
+},
+{
+"id": "section_46",
+"name": "Section L'Observatoire: revolutionary committee",
+"kind": "location",
+"x": 831,
+"y": 1165
+},
+{
+"id": "section_47",
+"name": "Section Jardin-des-Plantes: revolutionary committee",
+"kind": "location",
+"x": 1324,
+"y": 662
+},
+{
+"id": "section_48",
+"name": "Section Gobelins: revolutionary committee",
+"kind": "location",
+"x": 793,
+"y": 1823
+},
+{
+"id": "defarge_wine_shop",
+"name": "Defarge's wine shop (Saint-Antoine)",
+"kind": "story",
+"x": 2738,
+"y": 71
+},
+{
+"id": "tellson_bank",
+"name": "Tellson's Paris house (banking room; Lorry's rooms upstairs)",
+"kind": "story",
+"x": -1269,
+"y": -814
+},
+{
+"id": "la_force",
+"name": "La Force: the greffe and guard house (gate on rue du Roi-de-Sicile)",
+"kind": "story",
+"x": 1786,
+"y": -445
+},
+{
+"id": "conciergerie",
+"name": "The Conciergerie (prisoners' corridor, Darnay's cell)",
+"kind": "story",
+"x": 614,
+"y": -465
+},
+{
+"id": "tribunal",
+"name": "The Revolutionary Tribunal (Palais de Justice)",
+"kind": "story",
+"x": 496,
+"y": -422
+},
+{
+"id": "manette_lodging",
+"name": "Lucie's lodging (the Manettes' rooms, courtyard gate)",
+"kind": "story",
+"x": -1439,
+"y": -357
+},
+{
+"id": "departure_barrier",
+"name": "The Barrier the Manettes leave by (Barriere de la Chapelle, road north)",
+"kind": "story",
+"x": 1677,
+"y": -3565
+},
+{
+"id": "commune",
+"name": "Hotel de Ville (Commune)",
+"kind": "story",
+"x": 1220,
+"y": -437
+},
+{
+"id": "section_saint_antoine",
+"name": "Section of Saint-Antoine committee (Montreuil)",
+"kind": "story",
+"x": 3290,
+"y": -1
+},
+{
+"id": "wood_sawyer_corner",
+"name": "The corner by the prison wall and the wood-sawyer's hut",
+"kind": "story",
+"x": 1793,
+"y": -344
+},
+{
+"id": "pross_wine_shop",
+"name": "The Good Republican Brutus of Antiquity (Pross meets her brother)",
+"kind": "story",
+"x": -279,
+"y": -1138
+},
+{
+"id": "chemist_shop",
+"name": "The chemist's shop Carton visits",
+"kind": "story",
+"x": 1598,
+"y": -335
+},
+{
+"id": "notre_dame_door",
+"name": "The cathedral door between the towers (Notre-Dame, west front)",
+"kind": "story",
+"x": 911,
+"y": -68
+},
+{
+"id": "pont_neuf",
+"name": "Pont Neuf",
+"kind": "story",
+"x": 364,
+"y": -536
+},
+{
+"id": "pont_au_change",
+"name": "Pont au Change",
+"kind": "story",
+"x": 751,
+"y": -467
+},
+{
+"id": "church_steps_saint_honore",
+"name": "The steps of a church on the rue Saint-Honore (Saint-Roch; the Spy waits)",
+"kind": "story",
+"x": 247,
+"y": -1032
+},
+{
+"id": "guillotine",
+"name": "La Guillotine, Place de la Revolution (the place of execution, December 1793)",
+"kind": "story",
+"x": -1120,
+"y": -1474
+},
+{
+"id": "named:cite",
+"name": "The Cite: parvis Notre-Dame",
+"kind": "landmark",
+"x": 912,
+"y": -109
+},
+{
+"id": "named:les_halles",
+"name": "The Halles",
+"kind": "landmark",
+"x": 703,
+"y": -1087
+},
+{
+"id": "named:notre_dame",
+"name": "Notre-Dame",
+"kind": "landmark",
+"x": 969,
+"y": -95
+},
+{
+"id": "named:palais_de_justice",
+"name": "Palais de Justice",
+"kind": "landmark",
+"x": 592,
+"y": -385
+},
+{
+"id": "named:hotel_de_ville",
+"name": "Hotel de Ville",
+"kind": "landmark",
+"x": 1160,
+"y": -444
+},
+{
+"id": "named:place_de_la_revolution",
+"name": "Place de la Revolution",
+"kind": "landmark",
+"x": -1116,
+"y": -1465
+},
+{
+"id": "named:bastille_site",
+"name": "Bastille site",
+"kind": "landmark",
+"x": 2400,
+"y": -81
+},
+{
+"id": "named:palais_royal",
+"name": "Palais-Royal",
+"kind": "landmark",
+"x": 22,
+"y": -1177
+},
+{
+"id": "named:faubourg_saint_antoine",
+"name": "rue du Faubourg Saint-Antoine",
+"kind": "landmark",
+"x": 3799,
+"y": 325
+},
+{
+"id": "named:quay",
+"name": "Quai at the Place de la Revolution",
+"kind": "landmark",
+"x": -1221,
+"y": -1277
+},
+{
+"id": "named:barriere",
+"name": "Barrière Montparnasse",
+"kind": "landmark",
+"x": -858,
+"y": 1264
+},
+{
+"id": "named:market_garden",
+"name": "Market-garden edge",
+"kind": "landmark",
+"x": 4131,
+"y": -395
+}
+]
+}

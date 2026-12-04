@@ -1,0 +1,69 @@
+{
+ "what": "People walk graph: street centrelines (and garden footpaths) as nodes and edges, city frame metres (x east, y north). Built by tools/people/build_walkgraph.py; read by game/web/src/people/walk/graph.js.",
+ "version": 1,
+ "file": "walk.bin",
+ "bytes": 165188,
+ "sha256_16": "4f6333b9132e1e8a",
+ "counts": {
+  "nodes": 6734,
+  "edges": 7917,
+  "streets": 4060,
+  "bridge_edges": 22,
+  "footpath_edges": 1098,
+  "link_edges": 241,
+  "dead_ends": 406,
+  "junctions": 2351
+ },
+ "bounds": [
+  -3679.67,
+  -2530.06,
+  4889.31,
+  3578.73
+ ],
+ "total_length_m": 395685.8,
+ "format": {
+  "endian": "little",
+  "header": "16 x u32/f32 words: magic 0x31475752 'RWG1', version, nodes N, edges E, streets S, 0, 0, 0, minx, miny, maxx, maxy (f32), 0, 0, 0, 0",
+  "sections": {
+   "nodes_xy_f32": 64,
+   "edges_ab_u32": 53936,
+   "edge_street_u16": 117272,
+   "edge_width_halfm_u8": 133108,
+   "edge_flags_u8": 141028,
+   "street_ids_u32": 148948
+  },
+  "nodes_xy_f32": "N x (x, y) float32 metres",
+  "edges_ab_u32": "E x (a, b) uint32 node indices, a < b, sorted",
+  "edge_street_u16": "E x index into street_ids (65535 = footpath or link), padded to 4 bytes",
+  "edge_width_halfm_u8": "E x street width in half metres, padded to 4 bytes",
+  "edge_flags_u8": "E x bits: 1 bridge, 2 footpath, 4 link (snap joint), 8 minor (rank 0), 16 quai",
+  "street_ids_u32": "S x street id from layout/streets.geojson"
+ },
+ "build": {
+  "inputs": {
+   "streets.geojson": "e617cfc9166bcc27",
+   "paths.jsonl": "f2ab9ea708673741",
+   "walkable.geojson": "b16a410cb2f40a17",
+   "buildings.jsonl": "eb15b97d6bd37126",
+   "structures.jsonl": "ea2b04f6bff986df"
+  },
+  "street_features": 4060,
+  "footpaths": 70,
+  "bridge_polygons": 13,
+  "crossing_splits": 174,
+  "snap_links": 204,
+  "open_ground_links": 102,
+  "snap_splits": 117,
+  "parts_before_keep": 39,
+  "main_part_length_m": 390056.6,
+  "main_part_share_of_length": 0.9594,
+  "parts_doors_touch": 25,
+  "parts_kept_joined": 7,
+  "doors_on_kept_parts": 399,
+  "joins_m_max_kept": 23.92,
+  "parts_dropped_join_too_long": 18,
+  "doors": 235391,
+  "doors_over_75m_from_graph": 3794,
+  "seconds": 10.1
+ }
+}

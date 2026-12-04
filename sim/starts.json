@@ -1,0 +1,26 @@
+{
+ "simVersion": 8,
+ "built": "2026-12-02T00:57:42.775Z",
+ "inputs": {
+  "rotsim.wasm": "a399272e64216c18",
+  "rotsim.mjs": "47c36ceda3ac08d5",
+  "data/city_sim.bin.gz": "21579d5c00d4d3db",
+  "data/content.json.gz": "f1215b3fa999571b",
+  "data/golden.bin.gz": "8d1797becc0868e3"
+ },
+ "characters": {
+  "carton": {
+   "file": "start_carton_v8.bin.gz",
+   "meta": "start_carton_v8.json",
+   "day": 119,
+   "date": "1793-12-29",
+   "digest": "e8a57fa08c4ee1d9",
+   "gz_bytes": 2958585
+  }
+ },
+ "opening_now": [
+  "darnay",
+  "manette",
+  "madame_defarge"
+ ]
+}

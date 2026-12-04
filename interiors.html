@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interiors</title>
+<style>:root{--bg:#15120f;--panel:#201b16;--ink:#eee6d8;--dim:#a89c88;--acc:#d9a441}html,body{background:var(--bg);height:100%;color:var(--ink);margin:0;font:13px/1.35 Georgia,serif;overflow:hidden}#c{width:100%;height:100%;display:block;position:fixed;inset:0}#side{background:color-mix(in srgb, var(--panel) 92%, transparent);box-sizing:border-box;z-index:2;width:250px;padding:10px;position:fixed;top:0;bottom:0;left:0;overflow-y:auto}#side h1{color:var(--acc);margin:2px 0 8px;font-size:16px}#side .grp{color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin:10px 0 3px;font-size:11px}#side a{color:var(--ink);cursor:pointer;border-radius:4px;padding:3px 6px;text-decoration:none;display:block}#side a:hover,#side a.on{background:#3a3026}#side a small{color:var(--dim)}#bar{z-index:2;flex-wrap:wrap;align-items:center;gap:8px;display:flex;position:fixed;top:8px;left:260px;right:8px}#bar button,#bar label{background:var(--panel);color:var(--ink);font:inherit;cursor:pointer;border:1px solid #4a3f33;border-radius:4px;padding:4px 9px}#bar button.on{border-color:var(--acc);color:var(--acc)}#info{color:var(--dim);z-index:2;pointer-events:none;text-shadow:0 1px 2px #000;position:fixed;bottom:8px;left:260px;right:8px}#hint{color:var(--ink);z-index:3;pointer-events:none;text-shadow:0 1px 3px #000;display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%)}@media (max-width:700px){#side{width:160px}#bar,#info{left:170px}}</style>
+  <script type="module" crossorigin src="./assets/interiors-BCbE6bpj.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-BF58tRDi.js">
+  <link rel="modulepreload" crossorigin href="./assets/room_spots-fjNxOCU8.js">
+  <link rel="modulepreload" crossorigin href="./assets/load-DP0p2F-T.js">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="side"><h1>Interiors</h1><div id="list">loading...</div></div>
+<div id="bar">
+  <button id="mOrbit" class="on">Orbit</button><button id="mWalk">Walk</button>
+  <button id="cEntry">From the door</button><button id="cBack">From the back</button>
+  <label>Day <input id="tod" type="range" min="0" max="1" step="0.01" value="0"> Night</label>
+</div>
+<div id="info"></div>
+<div id="hint">click to walk: WASD, mouse to look, Esc to stop</div>
+</body>
+</html>

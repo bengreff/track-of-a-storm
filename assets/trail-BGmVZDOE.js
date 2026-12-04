@@ -1,0 +1,1 @@
+export{t as createTrail}from"./trail-CVtrpnAZ.js";

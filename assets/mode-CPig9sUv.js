@@ -1,0 +1,1 @@
+var e=new URLSearchParams(location.search),t=e.has(`dev`),n=e.get(`start`),r=t&&!n||e.has(`shot`)||e.has(`noui`)||e.has(`place`)||e.has(`x`)||e.get(`mode`)===`fly`||e.has(`walker`);document.body.classList.add(r?`walker`:`game`);export{r as i,e as n,n as r,t};
